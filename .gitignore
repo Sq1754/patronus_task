@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+chroma_db/
+logs/
+*.egg-info/
+dist/
+build/

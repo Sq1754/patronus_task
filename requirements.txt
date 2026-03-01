@@ -1,0 +1,25 @@
+# PDF Extraction
+pdfplumber==0.11.4
+
+# Vector Store & Embeddings
+chromadb==0.5.23
+sentence-transformers==3.3.1
+
+# LLM - Groq (recommended, 30 RPM free tier)
+groq==1.0.0
+
+# LLM - Google Gemini (fallback, 5 RPM free tier)
+google-generativeai==0.8.4
+
+# API
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Math
+sympy==1.13.3
+
+# Logging
+loguru==0.7.3
+
+# Utilities
+python-dotenv==1.0.1
